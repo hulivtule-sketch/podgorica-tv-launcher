@@ -12,14 +12,15 @@ jobs:
     steps:
       - name: Checkout code
         uses: actions/checkout@v4
-
-      - name: Rename JPG to lowercase
+      - name: Move image to drawable-nodpi
         run: |
+          mkdir -p app/src/main/res/drawable-nodpi
           if [ -f app/src/main/res/drawable/podgorica_night.JPG ]; then
-            mv app/src/main/res/drawable/podgorica_night.JPG app/src/main/res/drawable/podgorica_night.jpg
+            mv app/src/main/res/drawable/podgorica_night.JPG app/src/main/res/drawable-nodpi/podgorica_night.jpg
+          elif [ -f app/src/main/res/drawable/podgorica_night.jpg ]; then
+            mv app/src/main/res/drawable/podgorica_night.jpg app/src/main/res/drawable-nodpi/podgorica_night.jpg
           fi
-
-      - name: Set up JDK 17
+           - name: Set up JDK 17
         uses: actions/setup-java@v4
         with:
           java-version: '17'
