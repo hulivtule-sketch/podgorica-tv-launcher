@@ -1,16 +1,20 @@
 pluginManagement {
     repositories {
         google()
+        maven { url = uri("https://googleapis.com") }
         mavenCentral()
         gradlePluginPortal()
     }
 }
+
 dependencyResolutionManagement {
-    repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
+    repositoriesMode.set(RepositoriesMode.PREFER_SETTINGS)
     repositories {
         google()
+        maven { url = uri("https://googleapis.com") }
         mavenCentral()
     }
 }
-rootProject.name = "PodgoricaLauncher"
+
+rootProject.name = "PodgoricaTV"
 include(":app")
