@@ -12,7 +12,7 @@
 
     <application
         android:allowBackup="true"
-        android:label="Podgorica TV Launcher"
+        android:label="Podgorica TV"
         android:supportsRtl="true"
         android:theme="@android:style/Theme.NoTitleBar.Fullscreen">
 
@@ -30,5 +30,5 @@
         </activity>
 
     </application>
-
 </manifest>
+
